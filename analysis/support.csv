@@ -1,0 +1,7 @@
+cohort,pairs,matched_repetitions,years,sites,sheets,cell,entry,links,years_in_calibration,sites_in_calibration,sheets_in_calibration,cell_in_calibration,entry_in_calibration,links_in_calibration
+early_WW,1325,36011,16,36,85,231,2159,14159,16,36,85,231,2159,14159
+early_EW,2197,58264,16,55,84,360,2131,23784,16,36,84,228,2129,13987
+early_EE,700,17675,16,19,81,132,2027,9678,16,0,81,0,2025,0
+late_WW,267,6538,15,19,68,88,1443,5285,0,14,0,0,0,0
+late_EW,587,14423,15,33,75,158,1570,10108,0,14,0,0,0,0
+late_EE,238,5868,14,14,54,71,1068,4262,0,0,0,0,0,0

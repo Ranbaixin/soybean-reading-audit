@@ -1,0 +1,3 @@
+# Follow-up on overlap in calibration
+
+After observing that test block deletions preserved the main signs, repeat the analysis by removing one entire represented year or one site in either role from **calibration** only. Keep all late eligibility decisions unchanged, including the historical exclusion list. Re-estimate the moment ratio and reselect the allocation in each training subset. Evaluate all four original budgets on the identical late E, late W and late cross-group cohorts. Report ranges, choices and sign counts even where they conflict with the main calibration. These are deliberate sensitivity calculations. They do not enter the frozen rule or estimate independent uncertainty.

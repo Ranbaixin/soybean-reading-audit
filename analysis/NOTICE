@@ -1,0 +1,18 @@
+When is a matched result from another site worth reading?
+A fixed-budget test on North American soybean trial means
+
+Ran Baixin, 2026
+OpenAI Codex (GPT-6) assisted with protocol development, source review,
+mathematical derivation, software, calculations, cross-checks and writing.
+
+Software is licensed under Apache-2.0.
+Original text, chart and aggregate analysis are licensed under CC BY 4.0.
+
+The source data package is SoyURT 1.0.0, Matheus Dalsente Krause and
+William Dale Beavis, 2022. https://doi.org/10.32614/CRAN.package.SoyURT
+CRAN lists CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+The release was filtered, matched across trial sheets and analyzed.
+No original data files are redistributed. Credit also belongs to the
+USDA ARS Northern Region Uniform Soybean Tests and cooperating institutions.
+See SOURCES.md for upstream permissions, provenance and limitations.
+No endorsement by data providers or collaborators is implied.

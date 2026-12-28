@@ -1,0 +1,9 @@
+stage,utc,file,sha256
+initial protocol,2026-12-28T01:11:57Z,PLAN.md,5cf3dd03e85491ec9bdaf9007ff020b914c73d3d8a35ad34889824e93c05d01f
+initial fit,2026-12-28T01:13:01Z,calibration.csv,7bccc8735e46fb504640225cfedb02261f6ed9f6e6939ddb5e5c7476bfe54202
+locked rule,2026-12-28T01:13:18Z,FROZEN.md,de2b5b6c9dfb3d9c41303d0c7f97c1e1b071e127efecfa42100259be2a5f3882
+fit implementation,2026-12-28T01:13:18Z,core.py,cebb533f11cff398ec02ec561de6157cddacc55e62e1335129af9cfe0c3bfaf7
+first evaluation completed by,2026-12-28T01:16:11Z,evaluation.csv,18fbe9bebfadd9b6ba8a686de59c7212ae481871c5de43d85d8cb80568f28f82
+post hoc roles,2026-12-28T01:16:11Z,ROLE.md,9bdedf5de491ccf3e40ddf05ae9618b21f780315bf64861d620bdb4d36e46f68
+post hoc refit,2026-12-28T01:22:19Z,REFIT.md,3bf64887ca55383293074f392b9e845ec436b8f46b7d313ea75e286bc6184211
+post hoc shared blocks,2026-12-28T01:24:46Z,DEPENDENCE.md,8bebd7d2d1d23be1dfc4dea22b751da4f4c44f5d5b8579f47284104744841e18

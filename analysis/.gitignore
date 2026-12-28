@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.local/
+trials.csv
+*pheno*
+*.rda
+*.rds
+inputs/
+sources/
+data/
+logs/

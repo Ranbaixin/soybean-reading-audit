@@ -1,0 +1,13 @@
+k,blocks,L1_25,L1_5,L2,L4,strictly_above,at_most
+3,sites,stable,stable,stable,stable,4,NA
+3,years,stable,stable,stable,stable,4,NA
+3,joint,stable,stable,stable,stable,4,NA
+5,sites,stable,stable,stable,stable,4,NA
+5,years,stable,stable,stable,stable,4,NA
+5,joint,stable,stable,stable,reversal,3.9111328125,3.91162109375
+9,sites,stable,stable,stable,stable,4,NA
+9,years,stable,stable,stable,reversal,3.34228515625,3.3427734375
+9,joint,stable,stable,stable,reversal,2.10546875,2.10595703125
+15,sites,stable,stable,stable,stable,4,NA
+15,years,stable,stable,stable,stable,4,NA
+15,joint,stable,stable,stable,reversal,2.95458984375,2.955078125

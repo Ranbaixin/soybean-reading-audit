@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying technical report and include the source revision."
+type: software
+title: "When is a matched result from another site worth reading? A fixed-budget test on North American soybean trial means"
+version: 1.0.0
+date-released: 2026-12-28
+authors:
+  - family-names: Ran
+    given-names: Baixin
+repository-code: "https://github.com/Ranbaixin/soybean-reading-audit"
+license: Apache-2.0
+preferred-citation:
+  type: report
+  title: "When is a matched result from another site worth reading? A fixed-budget test on North American soybean trial means"
+  authors:
+    - family-names: Ran
+      given-names: Baixin
+  doi: 10.5281/zenodo.25702521
+  year: 2026
